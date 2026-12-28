@@ -1,7 +1,15 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://lbhsekawan.github.io/Sekawan/</loc>
-    <lastmod>2026-12-28</lastmod>
-  </url>
-</urlset>
+  <url><loc>https://lbhsekawan.github.io/Sekawan/</loc></url>
+  <url><loc>https://lbhsekawan.github.io/Sekawan/layanan/ketenagakerjaan/</loc></url>
+  <url><loc>https://lbhsekawan.github.io/Sekawan/layanan/perdata/</loc></url>
+  <url><loc>https://lbhsekawan.github.io/Sekawan/layanan/pidana/</loc></url>
+  <url><loc>https://lbhsekawan.github.io/Sekawan/ruang-sekawan/</loc></url>
+  <url><loc>https://lbhsekawan.github.io/Sekawan/tentang/</loc></url>
+{% assign panduan = site.pages | where: "rubrik", "panduan" | sort: "prioritas" | reverse %}{% for item in panduan %}
+  <url><loc>https://lbhsekawan.github.io/Sekawan/ruang-sekawan/{{ item.slug_artikel }}/</loc></url>
+{% endfor %}</urlset>
